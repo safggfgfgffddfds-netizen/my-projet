@@ -1,0 +1,283 @@
+/* ------------------------ */
+/* GLOBAL */
+/* ------------------------ */
+body {
+    background-color: #000;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+    scroll-behavior: smooth; /* smooth scroll عند الضغط على الروابط */
+}
+
+img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+section {
+    padding: 80px 5%;
+}
+
+/* ------------------------ */
+/* STICKY HEADER */
+/* ------------------------ */
+.ben-header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(6px);
+}
+
+.ben-header__logo b {
+    font-size: 28px;
+    background-image: linear-gradient(to right, #ff00cc, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.ben-header__nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.ben-header__nav a:hover {
+    background-image: linear-gradient(to right, #ff00cc, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.ben-header__cta {
+    background-image: linear-gradient(to right, #ff00cc, #00bfff);
+    padding: 6px 15px;
+    border-radius: 25px;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+/* ------------------------ */
+/* HERO */
+/* ------------------------ */
+.ben-hero {
+    text-align: center;
+    padding-top: 120px;
+}
+
+.ben-hero__title {
+    font-size: 4rem;
+    background-image: linear-gradient(to right, #ff00cc, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+}
+
+.ben-hero__subtitle {
+    font-size: 28px;
+    margin-top: -10px;
+    color: #ddd;
+}
+
+.ben-hero__line {
+    width: 15%;
+    height: 3px;
+    background-image: linear-gradient(to right, #ff00cc, #00bfff);
+    margin: 10px auto;
+    border-radius: 4px;
+}
+
+.ben-hero__desc {
+    font-size: 16px;
+    color: #d9d9d9;
+}
+
+.ben-hero__socials {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.ben-icon {
+    width: 28px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.ben-icon:hover {
+    transform: scale(1.2);
+}
+
+/* ------------------------ */
+/* ABOUT */
+/* ------------------------ */
+.ben-about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.ben-about__title {
+    font-size: 2.5rem;
+    background-image: linear-gradient(to right, #ff00cc, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.ben-about__text {
+    font-size: 18px;
+    color: #ddd;
+    line-height: 1.7;
+    flex: 1 1 300px;
+}
+
+.ben-about__img {
+    width: 45%;
+    border-radius: 10px;
+    flex: 1 1 250px;
+}
+
+/* ------------------------ */
+/* PROJECTS */
+/* ------------------------ */
+.ben-projects__title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 50px;
+    background-image: linear-gradient(to right, #ff00cc, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.ben-projects__grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.ben-projects__item {
+    flex: 1 1 300px;
+    background-color: #111;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.ben-projects__item--text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #181818;
+    font-size: 2rem;
+    min-height: 200px;
+}
+
+/* ------------------------ */
+/* SKILLS */
+/* ------------------------ */
+.ben-skills__title {
+    font-size: 2.5rem;
+    text-align: center;
+    background-image: linear-gradient(to right, #ff00cc, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 60px;
+}
+
+.ben-skills__row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+}
+
+.ben-skill {
+    text-align: center;
+    padding: 20px;
+    width: 150px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.ben-skill:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.ben-skill img {
+    width: 55px;
+    margin-bottom: 10px;
+}
+
+.ben-skill h3 {
+    font-size: 16px;
+}
+
+/* ------------------------ */
+/* RESPONSIVE BREAKPOINTS */
+/* ------------------------ */
+
+/* TABLETS */
+@media (max-width: 900px) {
+    .ben-hero__title {
+        font-size: 3rem;
+    }
+    .ben-hero__subtitle {
+        font-size: 22px;
+    }
+    .ben-about__img {
+        width: 80%;
+    }
+    .ben-about__text {
+        font-size: 16px;
+    }
+    .ben-projects__item {
+        flex: 1 1 45%;
+    }
+    .ben-skills__row {
+        gap: 20px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .ben-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .ben-header__nav a {
+        margin: 0 8px;
+        font-size: 16px;
+    }
+    .ben-hero__title {
+        font-size: 2.2rem;
+    }
+    .ben-hero__subtitle {
+        font-size: 18px;
+    }
+    .ben-about {
+        flex-direction: column;
+        align-items: center;
+    }
+    .ben-projects__item {
+        flex: 1 1 100%;
+    }
+    .ben-skills__row {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+    .ben-skill {
+        width: 40%;
+    }
+}
